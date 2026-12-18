@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="si" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>යශ්මිත ව්‍යාපාරිකයෝ | පොල් කැඩීම සහ මිලදී ගැනීමේ ඔබේ විශ්වාසවන්ත සහකරු</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Abhaya Libre & Noto Sans Sinhala -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sinhala: ['"Noto Sans Sinhala"', 'sans-serif'],
+                        heading: ['"Abhaya Libre"', '"Noto Sans Sinhala"', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            brown: '#3E2216',     /* Deep dark brown from logo */
+                            brownLight: '#5C3422',
+                            green: '#1E3D2F',     /* Rich forest green from logo */
+                            greenLight: '#2B5743',
+                            cream: '#F8F3E8',     /* Warm cream/beige background */
+                            creamDark: '#EFE7D4',
+                            gold: '#B8860B',      /* Gold/amber accent */
+                            goldLight: '#D4A017',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Noto Sans Sinhala', sans-serif;
+            background-color: #F8F3E8;
+            color: #3E2216;
+        }
+        .font-display {
+            font-family: 'Abhaya Libre', 'Noto Sans Sinhala', serif;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #1E3D2F 0%, #152b21 60%, #3E2216 100%);
+            background-image: radial-gradient(rgba(184, 134, 11, 0.14) 1.5px, transparent 1.5px), linear-gradient(135deg, #1E3D2F 0%, #24382c 55%, #3E2216 100%);
+            background-size: 28px 28px, 100% 100%;
+        }
+        .ornate-border {
+            border: 2px solid #B8860B;
+            box-shadow: inset 0 0 0 4px #F8F3E8, inset 0 0 0 5px rgba(62, 34, 22, 0.25);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-gold selection:text-white">
+
+    <!-- ==========================================
+         HEADER & NAVIGATION
+         ========================================== -->
+    <header class="sticky top-0 z-50 bg-brand-brown/95 backdrop-blur-md text-brand-cream shadow-lg border-b-2 border-brand-gold/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-18 py-2.5 flex items-center justify-between gap-4">
+            <!-- Brand Logo & Name -->
+            <a href="#home" class="flex items-center gap-3 group">
+                <!--
+                    ලෝගෝ පින්තූරය (LOGO IMAGE):
+                    ඔබේ සැබෑ ලෝගෝ ගොනුව (`logo.jpg`) මෙම index.html ගොනුව ඇති ෆෝල්ඩරයටම දමා,
+                    පහත <img> ටැග් එකේ comment එක ඉවත් කර SVG එක වෙනුවට භාවිතා කරන්න.
+                -->
+                <div class="w-12 h-12 rounded-full bg-brand-cream border-2 border-brand-gold p-0.5 flex items-center justify-center shadow-md overflow-hidden flex-shrink-0 group-hover:scale-105 transition-transform">
+                    <!-- <img src="logo.jpg" alt="යශ්මිත ව්‍යාපාරිකයෝ ලෝගෝ" class="w-full h-full object-cover rounded-full"> -->
+                    <svg class="w-full h-full" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Yashmitha Emblem">
+                        <circle cx="50" cy="50" r="46" stroke="#3E2216" stroke-width="3" fill="#F8F3E8"/>
+                        <circle cx="50" cy="50" r="40" stroke="#B8860B" stroke-width="1.5" stroke-dasharray="4 2"/>
+                        <!-- Palm leaves -->
+                        <path d="M50 32 C38 22, 26 24, 22 32 C32 28, 42 30, 50 36 Z" fill="#1E3D2F"/>
+                        <path d="M50 32 C62 22, 74 24, 78 32 C68 28, 58 30, 50 36 Z" fill="#1E3D2F"/>
+                        <path d="M50 30 C42 14, 30 14, 26 20 C36 19, 44 24, 50 32 Z" fill="#1E3D2F"/>
+                        <path d="M50 30 C58 14, 70 14, 74 20 C64 19, 56 24, 50 32 Z" fill="#1E3D2F"/>
+                        <path d="M50 30 C48 14, 52 14, 50 30 Z" fill="#1E3D2F"/>
+                        <!-- Curved Trunk -->
+                        <path d="M50 34 Q40 52 48 72 L53 72 Q46 52 53 34 Z" fill="#3E2216"/>
+                        <!-- Coconuts -->
+                        <circle cx="58" cy="57" r="6" fill="#3E2216"/>
+                        <circle cx="67" cy="59" r="5.5" fill="#5C3422"/>
+                        <!-- Supportive Hands -->
+                        <path d="M26 56 Q28 74 47 78 L47 74 Q34 70 31 56 Z" fill="#3E2216"/>
+                        <path d="M74 56 Q72 74 53 78 L53 74 Q66 70 69 56 Z" fill="#3E2216"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="font-display font-extrabold text-xl sm:text-2xl leading-none tracking-wide text-brand-cream">යශ්මිත ව්‍යාපාරිකයෝ</h1>
+                    <p class="text-[10px] sm:text-[11px] text-brand-goldLight leading-tight mt-0.5 hidden sm:block">පොල් කැඩීම සහ මිලදී ගැනීමේ ඔබේ විශ්වාසවන්ත සහකරු</p>
+                </div>
+            </a>
+
+            <!-- Navigation Links (Desktop) -->
+            <nav class="hidden lg:flex items-center gap-6 text-sm font-medium">
+                <a href="#home" class="hover:text-brand-goldLight transition-colors">මුල් පිටුව</a>
+                <a href="#vision" class="hover:text-brand-goldLight transition-colors">අපේ දැක්ම</a>
+                <a href="#services" class="hover:text-brand-goldLight transition-colors">සේවාවන්</a>
+                <a href="#order" class="hover:text-brand-goldLight transition-colors">ඇණවුම් කරන්න</a>
+                <a href="#contact" class="hover:text-brand-goldLight transition-colors">විමසීම්</a>
+            </nav>
+
+            <!-- Prominent WhatsApp Contact Button -->
+            <a href="https://wa.me/94773664116" target="_blank" class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe57] text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2 rounded-full shadow-md transition-all">
+                <i class="fa-brands fa-whatsapp text-base sm:text-lg"></i>
+                <span class="hidden sm:inline">077 366 4116</span>
+                <span class="sm:hidden">WhatsApp</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section id="home" class="hero-bg text-brand-cream relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 lg:py-24 flex flex-col lg:flex-row items-center gap-10">
+            <!-- Hero Text -->
+            <div class="flex-1 text-center lg:text-left space-y-5">
+                <div class="inline-flex items-center gap-2 bg-brand-gold/20 border border-brand-gold/60 text-brand-cream text-xs sm:text-sm font-semibold px-4 py-1.5 rounded-full">
+                    <i class="fa-solid fa-star text-brand-goldLight"></i> ශ්‍රී ලංකාවේ විශ්වාසවන්ත පොල් ව්‍යාපාරය
+                </div>
+
+                <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-wide text-white">
+                    යශ්මිත <span class="text-brand-goldLight">ව්‍යාපාරිකයෝ</span>
+                </h2>
+
+                <p class="text-lg sm:text-xl font-medium text-brand-cream/95">
+                    "පොල් කැඩීම සහ මිලදී ගැනීමේ ඔබේ විශ්වාසවන්ත සහකරු..."
+                </p>
+
+                <!-- Clear Service Banner -->
+                <div class="bg-white/10 backdrop-blur-sm border border-brand-gold/40 rounded-2xl p-4 sm:p-5 text-sm sm:text-base text-brand-cream/95 max-w-2xl mx-auto lg:mx-0">
+                    <p class="font-bold text-brand-goldLight mb-2">
+                        <i class="fa-solid fa-circle-check mr-1.5"></i> අපි මිලදී ගන්නා සහ සපයන සියලුම පොල් නිෂ්පාදන:
+                    </p>
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs sm:text-sm font-semibold">
+                        <span class="bg-brand-brown/80 border border-brand-gold/40 px-3 py-1 rounded-full">🥥 පොල් (අමු/වියළි)</span>
+                        <span class="bg-brand-brown/80 border border-brand-gold/40 px-3 py-1 rounded-full">🫙 පොල්තෙල්</span>
+                        <span class="bg-brand-brown/80 border border-brand-gold/40 px-3 py-1 rounded-full">🧺 කොප්පරා</span>
+                        <span class="bg-brand-greenLight/90 border border-brand-gold/40 px-3 py-1 rounded-full">🌴 පොල් කැඩීමේ සේවාව</span>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-3">
+                    <a href="#order" onclick="setOrderMode('BUY')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-gold hover:bg-brand-goldLight text-brand-brown font-extrabold px-7 py-3.5 rounded-xl shadow-lg hover:shadow-xl transition-all text-base">
+                        <i class="fa-solid fa-basket-shopping"></i> දැන්ම ඇණවුම් කරන්න
+                    </a>
+                    <a href="#order" onclick="setOrderMode('SELL')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-transparent hover:bg-white/15 border-2 border-brand-cream text-white font-bold px-7 py-3 rounded-xl transition-all text-base">
+                        <i class="fa-solid fa-handshake"></i> විකුණුම් / මිලදී ගැනීම්
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Emblem Showcase -->
+            <div class="w-full max-w-xs sm:max-w-sm flex-shrink-0">
+                <div class="bg-brand-cream p-5 sm:p-6 rounded-3xl shadow-2xl border-4 border-brand-gold text-center space-y-3">
+                    <!-- Large Logo Emblem (Replace src="logo.jpg" inside img tag if you upload your photo) -->
+                    <div class="w-44 h-44 sm:w-52 sm:h-52 mx-auto flex items-center justify-center">
+                        <!-- <img src="logo.jpg" alt="යශ්මිත ව්‍යාපාරිකයෝ ලෝගෝ" class="w-full h-full object-contain rounded-full"> -->
+                        <svg class="w-full h-full" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Outer decorative traditional ring -->
+                            <circle cx="100" cy="100" r="94" stroke="#3E2216" stroke-width="4" fill="#F8F3E8"/>
+                            <circle cx="100" cy="100" r="85" stroke="#B8860B" stroke-width="2" stroke-dasharray="8 5"/>
+                            <circle cx="100" cy="100" r="80" stroke="#3E2216" stroke-width="1.5"/>
+                            <!-- Palm tree canopy -->
+                            <path d="M100 62 C72 42, 46 46, 38 64 C58 55, 80 58, 100 72 Z" fill="#1E3D2F"/>
+                            <path d="M100 62 C128 42, 154 46, 162 64 C142 55, 120 58, 100 72 Z" fill="#1E3D2F"/>
+                            <path d="M100 58 C82 26, 56 26, 48 40 C68 36, 86 46, 100 64 Z" fill="#1E3D2F"/>
+                            <path d="M100 58 C118 26, 144 26, 152 40 C132 36, 114 46, 100 64 Z" fill="#1E3D2F"/>
+                            <path d="M100 56 C94 24, 106 24, 100 56 Z" fill="#1E3D2F"/>
+                            <path d="M100 68 C78 66, 60 76, 54 90 C70 80, 84 74, 100 76 Z" fill="#2B5743"/>
+                            <path d="M100 68 C122 66, 140 76, 146 90 C130 80, 116 74, 100 76 Z" fill="#2B5743"/>
+                            <!-- Curved Trunk -->
+                            <path d="M98 68 Q78 106 96 146 L108 146 Q92 106 105 68 Z" fill="#3E2216"/>
+                            <!-- Coconuts bunch -->
+                            <circle cx="116" cy="116" r="14" fill="#3E2216"/>
+                            <circle cx="136" cy="122" r="12.5" fill="#5C3422"/>
+                            <circle cx="126" cy="108" r="11" fill="#4A2A1B"/>
+                            <!-- Supportive Hands -->
+                            <path d="M48 112 Q52 152 94 162 L94 152 Q66 144 59 112 Z" fill="#3E2216"/>
+                            <path d="M152 112 Q148 152 106 162 L106 152 Q134 144 141 112 Z" fill="#3E2216"/>
+                            <!-- Roots -->
+                            <path d="M72 162 Q100 156 128 162 Q100 168 72 162 Z" fill="#B8860B"/>
+                        </svg>
+                    </div>
+                    <div class="border-t border-brand-gold/40 pt-3">
+                        <p class="font-display font-bold text-2xl text-brand-brown">යශ්මිත ව්‍යාපාරිකයෝ</p>
+                        <p class="text-xs font-semibold text-brand-green mt-0.5">විශ්වාසය • ගුණාත්මක බව • සාධාරණ මිල</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         VISION & MISSION SECTION (දැක්ම සහ මෙහෙවර)
+         ========================================== -->
+    <section id="vision" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+        <div class="text-center mb-10 space-y-2">
+            <span class="text-brand-gold font-bold text-sm uppercase tracking-wider">අපේ අරමුණ</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-brown">අපේ දැක්ම සහ මෙහෙවර</h2>
+            <div class="w-24 h-1 bg-brand-gold mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+            <!-- Vision Card -->
+            <div class="bg-white ornate-border rounded-3xl p-7 sm:p-9 space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-green text-brand-cream flex items-center justify-center text-xl shadow-sm">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-brand-green">දැක්ම</h3>
+                </div>
+                <p class="text-brand-brown/95 text-base sm:text-lg leading-relaxed font-medium italic">
+                    "මා නොව ඔබ... උට්ඨාන වීර්යයත්, අධිෂ්ඨානයත් ලොව බලවත්ම අවිය ලෙස හඳුනාගත් "යශ්මිත" ව්‍යාපාරය, දැයේ මානව සම්පත සවිබල ගන්වා තම දෙපයින් නැගී සිට ඔසවා තැබීමට මම අදිටන් කරගනිමි..."
+                </p>
+            </div>
+
+            <!-- Mission Card -->
+            <div class="bg-white ornate-border rounded-3xl p-7 sm:p-9 space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-brown text-brand-cream flex items-center justify-center text-xl shadow-sm">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-brand-brown">මෙහෙවර</h3>
+                </div>
+                <p class="text-brand-brown/95 text-base sm:text-lg leading-relaxed font-medium italic">
+                    "මෙම ව්‍යාපාරය හුදෙක් ලාභ ලැබීමේ අරමුණින්ම සිදු කරන්නක් නොව, දුගී දුප්පත් හා අසරණ ජනතාව සඳහා සාධාරණය ඉටු කිරීමයි. එපමණක් නොව, ලොව විශිෂ්ටතම නාමයක් ගොඩනැගීම මාගේ පරම අභිප්‍රායයි..."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         PRODUCTS & SERVICES SECTION
+         ========================================== -->
+    <section id="services" class="bg-brand-creamDark/60 border-y border-brand-gold/25 py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+                <span class="text-brand-green font-bold text-sm uppercase tracking-wider">අපේ සේවාවන්</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-brown">අපි මිලදී ගන්නා සහ සපයන දෑ</h2>
+                <p class="text-sm sm:text-base text-brand-brown/80">සාධාරණ මිලට මිලදී ගැනීමත්, උසස් ප්‍රමිතියෙන් සැපයීමත් අපගේ වගකීමයි.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1: Coconuts -->
+                <div class="bg-white rounded-2xl p-6 shadow-md border border-brand-gold/30 hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col items-center text-center space-y-3">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-cream flex items-center justify-center text-3xl border border-brand-gold/40">
+                        🥥
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-brand-brown">පොල් (අමු/වියළි)</h3>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed flex-1">
+                        හොඳින් පැසුණු, කිරි බහුල අමු සහ වියළි පොල් තොග හා සිල්ලර වශයෙන් මිලදී ගැනීම සහ අලෙවිය.
+                    </p>
+                    <a href="#order" onclick="selectProductById('coconut')" class="text-xs font-bold text-brand-green hover:text-brand-gold transition flex items-center gap-1">
+                        මිල ගණනය කරන්න <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2: Coconut Oil -->
+                <div class="bg-white rounded-2xl p-6 shadow-md border border-brand-gold/30 hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col items-center text-center space-y-3">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-cream flex items-center justify-center text-3xl border border-brand-gold/40">
+                        🫙
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-brand-brown">පිරිසිදු පොල්තෙල්</h3>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed flex-1">
+                        100% ක් ස්වාභාවික, කිසිදු රසායනික ද්‍රව්‍යයක් මිශ්‍ර නොකළ පිරිසිදු පොල්තෙල් මිලදී ගැනීම සහ සැපයීම.
+                    </p>
+                    <a href="#order" onclick="selectProductById('oil')" class="text-xs font-bold text-brand-green hover:text-brand-gold transition flex items-center gap-1">
+                        මිල ගණනය කරන්න <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3: Copra -->
+                <div class="bg-white rounded-2xl p-6 shadow-md border border-brand-gold/30 hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col items-center text-center space-y-3">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-cream flex items-center justify-center text-3xl border border-brand-gold/40">
+                        🧺
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-brand-brown">කොප්පරා</h3>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed flex-1">
+                        හොඳින් වේළාගත් උසස් තත්ත්වයේ කොප්පරා ඕනෑම ප්‍රමාණයක් ඉහළම වෙළඳපොළ මිලට මිලදී ගැනීම.
+                    </p>
+                    <a href="#order" onclick="selectProductById('copra')" class="text-xs font-bold text-brand-green hover:text-brand-gold transition flex items-center gap-1">
+                        මිල ගණනය කරන්න <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4: Harvesting -->
+                <div class="bg-brand-green text-brand-cream rounded-2xl p-6 shadow-md border border-brand-gold/60 hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col items-center text-center space-y-3">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-cream/15 flex items-center justify-center text-3xl border border-brand-gold/60">
+                        🌴
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-brand-goldLight">පොල් කැඩීමේ සේවාව</h3>
+                    <p class="text-xs sm:text-sm text-brand-cream/90 leading-relaxed flex-1">
+                        පළපුරුදු, විශ්වාසවන්ත කාර්ය මණ්ඩලයක් සමඟින් ඔබේ වත්තේ පොල් ආරක්ෂිතව හා පිළිවෙළට කඩා ගැනීම.
+                    </p>
+                    <a href="#order" onclick="selectProductById('harvesting')" class="text-xs font-bold text-brand-goldLight hover:underline flex items-center gap-1">
+                        සේවාව වෙන්කරගන්න <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         INTERACTIVE ONLINE ORDER CALCULATOR
+         ========================================== -->
+    <section id="order" class="max-w-5xl mx-auto px-4 sm:px-6 py-16">
+        <div class="bg-white rounded-3xl shadow-2xl border-2 border-brand-gold/50 overflow-hidden">
+            <!-- Header Bar -->
+            <div class="bg-brand-brown text-brand-cream px-6 sm:px-8 py-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold flex items-center gap-2.5">
+                        <i class="fa-solid fa-calculator text-brand-goldLight"></i> ඔන්ලයින් ඇණවුම් සහ මිල ගණනය
+                    </h2>
+                    <p class="text-xs sm:text-sm text-brand-cream/80 mt-0.5">ප්‍රමාණය තෝරපු වහාම මුළු මුදල පහතින් පෙන්වයි. WhatsApp හරහා ක්ෂණිකව දැනුම් දෙන්න.</p>
+                </div>
+                <span class="text-xs bg-brand-green px-3 py-1.5 rounded-full font-semibold w-fit border border-brand-gold/40">
+                    <i class="fa-solid fa-bell text-brand-goldLight mr-1"></i> ක්ෂණික WhatsApp දැනුම්දීම
+                </span>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-6">
+                <!-- Buy / Sell Mode Toggle -->
+                <div class="flex bg-brand-cream p-1.5 rounded-2xl border border-brand-gold/30 max-w-md mx-auto">
+                    <button type="button" id="mode-buy" onclick="setOrderMode('BUY')" class="flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all bg-brand-green text-white shadow-sm">
+                        <i class="fa-solid fa-cart-shopping mr-1.5"></i> මිලදී ගැනීමට (Buy)
+                    </button>
+                    <button type="button" id="mode-sell" onclick="setOrderMode('SELL')" class="flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all text-brand-brown hover:bg-brand-creamDark">
+                        <i class="fa-solid fa-handshake mr-1.5"></i> විකිණීමට (Sell)
+                    </button>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                    <!-- Left: Product & Quantity Calculator -->
+                    <div class="lg:col-span-6 space-y-5">
+                        <!-- Product Select -->
+                        <div>
+                            <label for="product-select" class="block text-sm font-bold text-brand-brown mb-2">
+                                <i class="fa-solid fa-list text-brand-gold mr-1.5"></i> නිෂ්පාදනය / සේවාව තෝරන්න
+                            </label>
+                            <select id="product-select" onchange="calculateTotal()" class="w-full bg-brand-cream/60 border-2 border-brand-gold/40 rounded-xl px-4 py-3 text-sm sm:text-base font-bold text-brand-brown focus:border-brand-green focus:ring-2 focus:ring-brand-green/20 outline-none">
+                                <!-- Options populated by JS from CONFIG -->
+                            </select>
+                        </div>
+
+                        <!-- Quantity Selector (+/- and direct input) -->
+                        <div>
+                            <label for="order-qty" class="block text-sm font-bold text-brand-brown mb-2">
+                                <i class="fa-solid fa-hashtag text-brand-gold mr-1.5"></i> ප්‍රමාණය (<span id="unit-label">ගෙඩි</span>)
+                            </label>
+                            <div class="flex items-center gap-3">
+                                <button type="button" onclick="adjustQty(-10)" class="px-3 py-3 rounded-xl bg-brand-creamDark hover:bg-brand-brown hover:text-white font-bold text-xs transition border border-brand-gold/30">-10</button>
+                                <button type="button" onclick="adjustQty(-1)" class="w-12 h-12 rounded-xl bg-brand-creamDark hover:bg-brand-brown hover:text-white font-bold text-xl transition flex items-center justify-center border border-brand-gold/30">−</button>
+                                <input type="number" id="order-qty" value="10" min="1" oninput="calculateTotal()" class="flex-1 text-center bg-white border-2 border-brand-gold/50 rounded-xl py-2.5 text-xl font-extrabold text-brand-brown focus:border-brand-green outline-none">
+                                <button type="button" onclick="adjustQty(1)" class="w-12 h-12 rounded-xl bg-brand-creamDark hover:bg-brand-brown hover:text-white font-bold text-xl transition flex items-center justify-center border border-brand-gold/30">+</button>
+                                <button type="button" onclick="adjustQty(10)" class="px-3 py-3 rounded-xl bg-brand-creamDark hover:bg-brand-brown hover:text-white font-bold text-xs transition border border-brand-gold/30">+10</button>
+                            </div>
+                        </div>
+
+                        <!-- Real-time Total Price Display Card -->
+                        <div class="bg-brand-green text-brand-cream rounded-2xl p-6 shadow-inner border-2 border-brand-gold/70 space-y-2">
+                            <div class="flex justify-between text-xs sm:text-sm text-brand-cream/80">
+                                <span>ඒකක මිල (Unit Price):</span>
+                                <span id="display-unit-price" class="font-semibold">රු. 130</span>
+                            </div>
+                            <div class="flex justify-between text-xs sm:text-sm text-brand-cream/80">
+                                <span>තෝරාගත් ප්‍රමාණය:</span>
+                                <span id="display-qty-text" class="font-semibold">10 ගෙඩි</span>
+                            </div>
+                            <div class="border-t border-brand-gold/40 pt-3 flex justify-between items-center">
+                                <span class="font-bold text-base">ඇස්තමේන්තු මුළු මුදල:</span>
+                                <span id="display-total-price" class="font-display text-3xl sm:text-4xl font-extrabold text-brand-goldLight">රු. 1,300</span>
+                            </div>
+                            <p class="text-[11px] text-brand-cream/70 pt-1">
+                                * දෛනික වෙළඳපොළ මිල ගණන් සහ ප්‍රවාහනය අනුව අවසන් මිල සුළු වශයෙන් වෙනස් විය හැක.
+                            </p>
+                        </div>
+
+                        <!-- Last Order History (from localStorage) -->
+                        <div id="last-order-box" class="hidden bg-brand-cream border border-brand-gold/40 rounded-2xl p-4 text-xs space-y-1">
+                            <div class="flex items-center justify-between font-bold text-brand-green">
+                                <span><i class="fa-solid fa-clock-rotate-left mr-1"></i> ඔබේ අවසන් ඇණවුම</span>
+                                <span id="last-order-id" class="text-brand-brown"></span>
+                            </div>
+                            <p id="last-order-summary" class="text-brand-brown/90"></p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Customer Details Form & WhatsApp Notification Buttons -->
+                    <div class="lg:col-span-6 bg-brand-cream/70 rounded-2xl p-5 sm:p-6 border border-brand-gold/30 space-y-4">
+                        <h3 class="font-display text-xl font-bold text-brand-brown border-b border-brand-gold/30 pb-2">
+                            ඔබේ විස්තර ඇතුළත් කරන්න
+                        </h3>
+
+                        <div>
+                            <label for="cust-name" class="block text-xs font-bold text-brand-brown mb-1">ඔබේ නම (Name) <span class="text-red-600">*</span></label>
+                            <input type="text" id="cust-name" placeholder="උදා: කමල් පෙරේරා" class="w-full bg-white border border-brand-gold/40 rounded-xl px-4 py-2.5 text-sm focus:border-brand-green outline-none">
+                        </div>
+
+                        <div>
+                            <label for="cust-phone" class="block text-xs font-bold text-brand-brown mb-1">දුරකථන අංකය (Phone) <span class="text-red-600">*</span></label>
+                            <input type="tel" id="cust-phone" placeholder="උදා: 077 123 4567" class="w-full bg-white border border-brand-gold/40 rounded-xl px-4 py-2.5 text-sm focus:border-brand-green outline-none">
+                        </div>
+
+                        <div>
+                            <label for="cust-address" class="block text-xs font-bold text-brand-brown mb-1">ලිපිනය / ප්‍රදේශය (Address) <span class="text-red-600">*</span></label>
+                            <textarea id="cust-address" rows="2" placeholder="ගම / නගරය සහ ලිපිනය..." class="w-full bg-white border border-brand-gold/40 rounded-xl px-4 py-2.5 text-sm focus:border-brand-green outline-none resize-none"></textarea>
+                        </div>
+
+                        <div>
+                            <label for="cust-notes" class="block text-xs font-bold text-brand-brown mb-1">අමතර සටහන් (Optional Notes)</label>
+                            <input type="text" id="cust-notes" placeholder="උදා: සෙනසුරාදා උදේට අවශ්‍යයි" class="w-full bg-white border border-brand-gold/40 rounded-xl px-4 py-2.5 text-sm focus:border-brand-green outline-none">
+                        </div>
+
+                        <!-- Inline Validation Message -->
+                        <div id="form-error" class="hidden bg-red-50 border border-red-200 text-red-700 text-xs font-semibold p-3 rounded-xl"></div>
+
+                        <!-- Two WhatsApp Notification Buttons -->
+                        <div class="space-y-2.5 pt-2">
+                            <button type="button" onclick="submitOrder('94773664116', '077 366 4116')" class="w-full flex items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe57] text-white font-bold py-3 px-4 rounded-xl shadow-md hover:shadow-lg transition-all text-sm sm:text-base cursor-pointer">
+                                <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp 1 (077 366 4116) වෙත යවන්න
+                            </button>
+
+                            <button type="button" onclick="submitOrder('94757203375', '075 720 3375')" class="w-full flex items-center justify-center gap-2.5 bg-brand-green hover:bg-brand-greenLight text-white font-bold py-3 px-4 rounded-xl shadow-md hover:shadow-lg transition-all text-sm sm:text-base border border-brand-gold/50 cursor-pointer">
+                                <i class="fa-brands fa-whatsapp text-xl text-[#25D366]"></i> WhatsApp 2 (075 720 3375) වෙත යවන්න
+                            </button>
+                        </div>
+                        <p class="text-[11px] text-center text-gray-600">
+                            <i class="fa-solid fa-bell text-brand-gold mr-1"></i> බොත්තම එබූ වහාම ඇණවුම් විස්තර ස්වයංක්‍රීයව WhatsApp හරහා අප වෙත ලැබේ.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer id="contact" class="bg-brand-brown text-brand-cream border-t-4 border-brand-gold">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-2.5">
+                <h4 class="font-display text-2xl font-extrabold text-brand-goldLight">යශ්මිත ව්‍යාපාරිකයෝ</h4>
+                <p class="text-xs text-brand-cream/85 leading-relaxed">
+                    "පොල් කැඩීම සහ මිලදී ගැනීමේ ඔබේ විශ්වාසවන්ත සහකරු..."<br>
+                    පොල්, පොල්තෙල්, කොප්පරා මිලදී ගැනීම සහ අලෙවිය.
+                </p>
+            </div>
+
+            <div class="space-y-3">
+                <h5 class="font-bold text-brand-goldLight text-sm">දුරකථන / WhatsApp ඇමතුම්</h5>
+                <div class="space-y-2 text-sm">
+                    <div class="flex items-center gap-3">
+                        <a href="tel:0773664116" class="hover:text-brand-goldLight transition font-bold"><i class="fa-solid fa-phone text-brand-goldLight mr-2"></i>077 366 4116</a>
+                        <a href="https://wa.me/94773664116" target="_blank" class="bg-[#25D366] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">WhatsApp</a>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <a href="tel:0757203375" class="hover:text-brand-goldLight transition font-bold"><i class="fa-solid fa-phone text-brand-goldLight mr-2"></i>075 720 3375</a>
+                        <a href="https://wa.me/94757203375" target="_blank" class="bg-[#25D366] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-2 md:text-right">
+                <h5 class="font-bold text-brand-goldLight text-sm">ඉක්මන් සබැඳි</h5>
+                <ul class="text-xs space-y-1.5 text-brand-cream/85">
+                    <li><a href="#home" class="hover:text-brand-goldLight transition">මුල් පිටුව</a></li>
+                    <li><a href="#vision" class="hover:text-brand-goldLight transition">අපේ දැක්ම සහ මෙහෙවර</a></li>
+                    <li><a href="#services" class="hover:text-brand-goldLight transition">සේවාවන්</a></li>
+                    <li><a href="#order" class="hover:text-brand-goldLight transition">ඔන්ලයින් ඇණවුම් කරන්න</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-white/10 py-4 text-center text-xs text-brand-cream/70">
+            &copy; 2026 යශ්මිත ව්‍යාපාරිකයෝ (Yashmitha Vyaparikayo). සියලුම හිමිකම් ඇවිරිණි.
+        </div>
+    </footer>
+
+    <!-- Live Confirmation Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 bg-brand-green text-white px-5 py-3.5 rounded-2xl shadow-2xl border-2 border-brand-gold flex items-center gap-3 text-sm font-bold transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none max-w-sm">
+        <i class="fa-solid fa-circle-check text-[#25D366] text-xl"></i>
+        <span id="toast-text">ඇණවුම සාර්ථකව සූදානම් කරන ලදී!</span>
+    </div>
+
+    <!-- ==========================================
+         JAVASCRIPT CONFIG & LOGIC
+         ========================================== -->
+    <script>
+        /**
+         * ==========================================================
+         * මිල ගණන් වෙනස් කරන ස්ථානය (EASY PRICE CONFIGURATION)
+         * මෙතැනින් ඔබට පොල්, පොල්තෙල්, කොප්පරා මිල ගණන් ඕනෑම වෙලාවක වෙනස් කළ හැක.
+         * ==========================================================
+         */
+        const CONFIG = {
+            BUSINESS_NAME: "යශ්මිත ව්‍යාපාරිකයෝ",
+            PRODUCTS: [
+                { id: "coconut", name: "පොල් (ගෙඩියක්)", unit: "ගෙඩි", buyPrice: 130, sellPrice: 110 },
+                { id: "oil", name: "පිරිසිදු පොල්තෙල් (ලීටර් 1)", unit: "ලීටර්", buyPrice: 1200, sellPrice: 1050 },
+                { id: "copra", name: "කොප්පරා (කිලෝ 1)", unit: "කිලෝ", buyPrice: 550, sellPrice: 480 },
+                { id: "harvesting", name: "පොල් කැඩීමේ සේවාව (ගස් ගණන)", unit: "ගස්", buyPrice: 150, sellPrice: 150 }
+            ]
+        };
+
+        let currentMode = "BUY"; // 'BUY' = මිලදී ගැනීමට, 'SELL' = විකිණීමට
+
+        window.onload = function () {
+            populateProducts();
+            calculateTotal();
+            loadLastOrder();
+        };
+
+        function formatLKR(amount) {
+            return "රු. " + Number(amount).toLocaleString("en-US");
+        }
+
+        function populateProducts() {
+            const select = document.getElementById("product-select");
+            select.innerHTML = CONFIG.PRODUCTS.map(p => {
+                const price = currentMode === "BUY" ? p.buyPrice : p.sellPrice;
+                return `<option value="${p.id}">${p.name} — ${formatLKR(price)}</option>`;
+            }).join("");
+        }
+
+        function setOrderMode(mode) {
+            currentMode = mode;
+            const buyBtn = document.getElementById("mode-buy");
+            const sellBtn = document.getElementById("mode-sell");
+
+            if (mode === "BUY") {
+                buyBtn.className = "flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all bg-brand-green text-white shadow-sm";
+                sellBtn.className = "flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all text-brand-brown hover:bg-brand-creamDark";
+            } else {
+                sellBtn.className = "flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all bg-brand-brown text-white shadow-sm";
+                buyBtn.className = "flex-1 py-2.5 px-4 rounded-xl text-sm font-bold transition-all text-brand-brown hover:bg-brand-creamDark";
+            }
+
+            const prevVal = document.getElementById("product-select").value;
+            populateProducts();
+            if (prevVal) document.getElementById("product-select").value = prevVal;
+            calculateTotal();
+        }
+
+        function selectProductById(id) {
+            document.getElementById("product-select").value = id;
+            calculateTotal();
+        }
+
+        function adjustQty(delta) {
+            const input = document.getElementById("order-qty");
+            let val = parseInt(input.value, 10) || 1;
+            val = Math.max(1, val + delta);
+            input.value = val;
+            calculateTotal();
+        }
+
+        function getSelectedProduct() {
+            const id = document.getElementById("product-select").value;
+            return CONFIG.PRODUCTS.find(p => p.id === id) || CONFIG.PRODUCTS[0];
+        }
+
+        function calculateTotal() {
+            const product = getSelectedProduct();
+            const qtyInput = document.getElementById("order-qty");
+            const qty = Math.max(1, parseInt(qtyInput.value, 10) || 1);
+            const unitPrice = currentMode === "BUY" ? product.buyPrice : product.sellPrice;
+            const total = unitPrice * qty;
+
+            document.getElementById("unit-label").textContent = product.unit;
+            document.getElementById("display-unit-price").textContent = formatLKR(unitPrice);
+            document.getElementById("display-qty-text").textContent = `${qty} ${product.unit}`;
+            document.getElementById("display-total-price").textContent = formatLKR(total);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            document.getElementById("toast-text").textContent = msg;
+            toast.classList.remove("translate-y-24", "opacity-0");
+            setTimeout(() => {
+                toast.classList.add("translate-y-24", "opacity-0");
+            }, 3500);
+        }
+
+        function loadLastOrder() {
+            try {
+                const saved = JSON.parse(localStorage.getItem("yashmitha_last_order"));
+                if (saved) {
+                    document.getElementById("last-order-id").textContent = saved.id;
+                    document.getElementById("last-order-summary").textContent =
+                        `${saved.modeLabel} | ${saved.productName} x ${saved.qty} (${saved.unit}) — ${saved.totalText}`;
+                    document.getElementById("last-order-box").classList.remove("hidden");
+                }
+            } catch (e) {
+                // Ignore storage errors
+            }
+        }
+
+        function submitOrder(waNumber, displayNumber) {
+            const name = document.getElementById("cust-name").value.trim();
+            const phone = document.getElementById("cust-phone").value.trim();
+            const address = document.getElementById("cust-address").value.trim();
+            const notes = document.getElementById("cust-notes").value.trim();
+            const errorBox = document.getElementById("form-error");
+
+            if (!name || !phone || !address) {
+                errorBox.textContent = "කරුණාකර ඔබේ නම, දුරකථන අංකය සහ ලිපිනය සම්පූර්ණ කරන්න.";
+                errorBox.classList.remove("hidden");
+                return;
+            }
+            errorBox.classList.add("hidden");
+
+            const product = getSelectedProduct();
+            const qty = Math.max(1, parseInt(document.getElementById("order-qty").value, 10) || 1);
+            const unitPrice = currentMode === "BUY" ? product.buyPrice : product.sellPrice;
+            const total = unitPrice * qty;
+            const totalText = formatLKR(total);
+            const modeLabel = currentMode === "BUY" ? "මිලදී ගැනීමක් (Buy)" : "විකිණීමක් (Sell)";
+            const orderId = "YV-" + Math.floor(100000 + Math.random() * 900000);
+
+            // Save to localStorage
+            try {
+                localStorage.setItem("yashmitha_last_order", JSON.stringify({
+                    id: orderId,
+                    modeLabel,
+                    productName: product.name,
+                    qty,
+                    unit: product.unit,
+                    totalText
+                }));
+                loadLastOrder();
+            } catch (e) {}
+
+            // Construct WhatsApp message
+            let message = `🥥 *${CONFIG.BUSINESS_NAME} - නව ඇණවුම් දැනුම්දීම*\n`;
+            message += `ඇණවුම් අංකය: *#${orderId}*\n`;
+            message += `වර්ගය: *${modeLabel}*\n`;
+            message += `--------------------------------\n`;
+            message += `නිෂ්පාදනය: ${product.name}\n`;
+            message += `ප්‍රමාණය: ${qty} ${product.unit}\n`;
+            message += `ඒකක මිල: ${formatLKR(unitPrice)}\n`;
+            message += `*ඇස්තමේන්තු මුළු මුදල: ${totalText}*\n`;
+            message += `--------------------------------\n`;
+            message += `*පාරිභෝගික විස්තර:*\n`;
+            message += `නම: ${name}\n`;
+            message += `දුරකථන අංකය: ${phone}\n`;
+            message += `ලිපිනය: ${address}\n`;
+            if (notes) {
+                message += `සටහන: ${notes}\n`;
+            }
+
+            showToast(`ඇණවුම #${orderId} WhatsApp (${displayNumber}) වෙත යොමු කෙරේ...`);
+            const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, "_blank");
+        }
+    </script>
+</body>
+</html>
